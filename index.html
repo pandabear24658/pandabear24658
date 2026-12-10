@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dave Davidson (@richs2101)</title>
+  <style>
+    :root {
+      --bg-color: #0f1117;
+      --card-bg: #181b24;
+      --section-bg: #202430;
+      --text-main: #f3f4f6;
+      --text-muted: #9ca3af;
+      --accent: #3b82f6;
+      --border: #2d3343;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+
+    body {
+      background-color: var(--bg-color);
+      color: var(--text-main);
+      display: flex;
+      justify-content: center;
+      padding: 40px 16px;
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 650px;
+      width: 100%;
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 32px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+    }
+
+    .header {
+      text-align: center;
+      margin-bottom: 28px;
+    }
+
+    .avatar {
+      width: 96px;
+      height: 96px;
+      border-radius: 50%;
+      background: var(--accent);
+      margin: 0 auto 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 2rem;
+      font-weight: bold;
+    }
+
+    .header h1 {
+      font-size: 1.75rem;
+    }
+
+    .header p {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+
+    .section {
+      background: var(--section-bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px 20px;
+      margin-bottom: 18px;
+    }
+
+    .section h2 {
+      font-size: 0.8rem;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      margin-bottom: 12px;
+      text-transform: uppercase;
+    }
+
+    ul {
+      list-style: none;
+    }
+
+    li {
+      margin-bottom: 8px;
+      font-size: 0.95rem;
+    }
+
+    li:last-child {
+      margin-bottom: 0;
+    }
+
+    .links {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+      gap: 12px;
+      margin-top: 24px;
+    }
+
+    .btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background: var(--section-bg);
+      color: var(--text-main);
+      text-decoration: none;
+      padding: 12px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      font-weight: 500;
+      transition: transform 0.15s ease, border-color 0.15s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+      border-color: var(--accent);
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 28px;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <div class="header">
+      <div class="avatar">DD</div>
+      <h1>Dave Davidson</h1>
+      <p>@richs2101</p>
+    </div>
+
+    <div class="section">
+      <h2>About Me</h2>
+      <ul>
+        <li>👋 Hello! My real name is Shane, RP name is Dave and I play Roblox and Fortnite</li>
+        <li>💻 Newbie Developer</li>
+        <li>🤖 I build Discord bots codes</li>
+        <li>⚡ Python, Node.js, Next.js</li>
+        <li>🏢 Hosting Owner of BloxCraft Creations</li>
+        <li>📻 Owner of Soundwave Radio (Shutdown)</li>
+        <li>📻 Station Manager of Remix Radio</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2>Currently in Education</h2>
+      <ul>
+        <li>🎓 BTEC Level 3 National Diploma in Information Technology at College</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2>Roblox Experiences</h2>
+      <ul>
+        <li>🪑 Chair of Governors & Group Founder - Phoenix High (shutdown)</li>
+        <li>🏫 Chair of Governors - Linton Primary School</li>
+        <li>🌴 PHR - Vice President of Tropikai</li>
+        <li>🍵 SHR - CEO of Starbeans Restaurant</li>
+        <li>🌊 Council Intern - Aquatic Pool</li>
+        <li>🥭 Chief Operations Officer of Mango Cafe (shutdown)</li>
+        <li>👔 HR - Executive Intern at McBurger's (inactive)</li>
+        <li>👔 HR - Executive Assistant of Public Relations Department at Aru Cafe</li>
+        <li>🍣 HR Director - Ardour Conveyor Sushi Restaurant</li>
+        <li>🍔 Executive Assistant - BurgerBlox</li>
+        <li>☕ Executive Managing Director of Staff Management Department - Pastel Cafe</li>
+        <li>👗 Fashion Executive - Viresto (inactive)</li>
+        <li>⭐️ Executive Officer of Human Resources Department at RoCrisp Restaurant</li>
+        <li>🧊 MR - General Manager of Glacé and is a Crimson Cadet Graduate of May 2025</li>
+        <li>📦 Intern Manager of CFK (shutdown)</li>
+        <li>🍩 Assistant Manager of Krispy Kreme LTD</li>
+        <li>🍳 Manager of Breakfast House</li>
+        <li>🫧 Operations Management of Blend and is a Community Advisor</li>
+        <li>⭐️ Supervisor of Hokui</li>
+        <li>☕ LR - Senior Barista of Frappe</li>
+        <li>☕ Barista of Venti Cafe</li>
+        <li>🍱 Shift Leader of Bambou Restaurant</li>
+        <li>👨‍🍳 Godly Chef - Senior Hibachi Chef of Kohaú Hibachi</li>
+        <li>🏪 Store Colleague - Bloxco</li>
+        <li>🥤 Management Intern - Freshly</li>
+        <li>⛳ Senior Store Colleague - Fairway PLC (shutdown)</li>
+        <li>🍵 Trainee - Honeyz Cafe (left)</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2>Former Roles</h2>
+      <ul>
+        <li>💻 Former Head of Tech - Preston School</li>
+        <li>🍵 Former Management Assistant - Honeyz Cafe</li>
+        <li>🌅 Former Executive Headteacher - Horizon Primary</li>
+        <li>🌲 Former Executive Headteacher - Greenwood Primary</li>
+        <li>🔗 Former General Manager of Blend</li>
+        <li>☕️ Former Manager of Hokui</li>
+        <li>☕ Former Director (Vice President and Overseer of the Marketing Board) at Sweetsiez Bakery</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2>Stats</h2>
+      <ul>
+        <li>📍 Location: UK</li>
+        <li>🎂 Joined: March 30, 2022</li>
+        <li>🕐 Current Time: <span id="uk-time">Loading...</span></li>
+      </ul>
+    </div>
+
+    <div class="links">
+      <a href="#" class="btn">🎮 Roblox Profile</a>
+      <a href="#" class="btn">🌐 My Radio Website</a>
+      <a href="#" class="btn">🐙 GitHub</a>
+      <a href="#" class="btn">💬 Add Discord</a>
+    </div>
+
+    <footer>
+      Made with ❤️ from Dave (richs2101)
+    </footer>
+  </div>
+
+  <script>
+    function updateUKTime() {
+      const now = new Date();
+      const options = {
+        timeZone: 'Europe/London',
+        hour: '2-digit',
+        minute: '2-digit',
+        timeZoneName: 'short'
+      };
+      document.getElementById('uk-time').textContent = new Intl.DateTimeFormat('en-GB', options).format(now);
+    }
+    updateUKTime();
+    setInterval(updateUKTime, 10000);
+  </script>
+
+</body>
+</html>
